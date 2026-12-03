@@ -1,0 +1,4 @@
+﻿  源.cpp
+D:\C语言\工程\验证\验证\源.cpp(4,1): warning C4326: “main”的返回类型应为“int”而非“void”
+D:\C语言\工程\验证\验证\源.cpp(8,15): warning C4267: “=”: 从“size_t”转换到“int”，可能丢失数据
+  验证.vcxproj -> D:\C语言\工程\验证\x64\Debug\验证.exe

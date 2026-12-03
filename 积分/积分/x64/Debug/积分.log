@@ -1,0 +1,3 @@
+﻿  源.cpp
+D:\C语言\工程\积分\积分\源.cpp(5,1): warning C4326: “main”的返回类型应为“int”而非“void”
+  积分.vcxproj -> D:\C语言\工程\积分\x64\Debug\积分.exe

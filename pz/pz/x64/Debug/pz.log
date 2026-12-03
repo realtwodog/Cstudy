@@ -1,0 +1,5 @@
+﻿  源.cpp
+D:\C语言\工程\pz\pz\源.cpp(33,21): warning C4244: “=”: 从“float”转换到“int”，可能丢失数据
+D:\C语言\工程\pz\pz\源.cpp(34,21): warning C4244: “=”: 从“float”转换到“int”，可能丢失数据
+D:\C语言\工程\pz\pz\源.cpp(14,6): warning C4101: “l”: 未引用的局部变量
+  pz.vcxproj -> D:\C语言\工程\pz\x64\Debug\pz.exe
